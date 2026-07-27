@@ -32,10 +32,30 @@ Output: [0,1]
  */
 class TwoSum {
 
-    fun getTransactionsByAmount(
+    fun getTransactionsByAmountOn2(
         transactionAmounts: IntArray,
-        total: Int
+        totalAmount: Int
     ): IntArray {
-        return TODO("Provide the return value")
+        /* Go for each position and compare it with
+         all next positions until find the total amount.
+
+         intArrayOf(2, 7, 11, 15)
+         total amount = 9
+        */
+
+        var resultTransactionsIndex = IntArray(2)
+
+        transactionAmounts.forEachIndexed { index, amount ->
+            // amount = 2
+            // compare with all other elements to find the total.
+            val targetAmount = totalAmount - amount
+            // targetAmount = 7
+            for (comparedIndex in index + 1 until transactionAmounts.size) {
+                if(transactionAmounts[comparedIndex] == targetAmount) {
+                    resultTransactionsIndex = intArrayOf(index, comparedIndex)
+                }
+            }
+        }
+        return resultTransactionsIndex
     }
 }
