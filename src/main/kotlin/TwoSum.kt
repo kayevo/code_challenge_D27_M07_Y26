@@ -5,6 +5,8 @@ Original problem: Two Sum ID 1: LeetCode #1 - Two Sum
 
 Problem: Get transactions by amount.
 
+Area: bank transactions management.
+
 Description:
 A camera purchase was paid using two separate bank transfers.
 Given a list containing the amount of each bank transfer and
@@ -32,7 +34,8 @@ Output: [0,1]
  */
 class TwoSum {
 
-    fun getTransactionsByAmountOn2(
+    // Time complexity = O(nˆ2); Space complexity = O(1)
+    fun getTransactionsIndicesByAmountOn2(
         transactionAmounts: IntArray,
         totalAmount: Int
     ): IntArray {

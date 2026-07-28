@@ -12,7 +12,7 @@ class TwoSumTests {
         val totalAmount = 9
 
         // When
-        val resultTransactionIndices = TwoSum().getTransactionsByAmountOn2(
+        val resultTransactionIndices = TwoSum().getTransactionsIndicesByAmountOn2(
             transactions,
             totalAmount
         )
@@ -30,7 +30,7 @@ class TwoSumTests {
         val totalAmount = 9
 
         // When
-        val resultTransactionIndices = TwoSum().getTransactionsByAmountOn2(
+        val resultTransactionIndices = TwoSum().getTransactionsIndicesByAmountOn2(
             transactions,
             totalAmount
         )
@@ -48,7 +48,7 @@ class TwoSumTests {
         val totalAmount = 6
 
         // When
-        val resultTransactionIndices = TwoSum().getTransactionsByAmountOn2(
+        val resultTransactionIndices = TwoSum().getTransactionsIndicesByAmountOn2(
             transactions,
             totalAmount
         )
@@ -66,7 +66,7 @@ class TwoSumTests {
         val totalAmount = 6
 
         // When
-        val resultTransactionIndices = TwoSum().getTransactionsByAmountOn2(
+        val resultTransactionIndices = TwoSum().getTransactionsIndicesByAmountOn2(
             transactions,
             totalAmount
         )
