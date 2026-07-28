@@ -16,8 +16,8 @@ must be exactly 150 ms (not 250 ms).
 
 ```
 class PTPaymentScreen(private val dispatcher: CoroutineDispatcher) {
-
-    // TODO: Implement this function to run concurrently
+...
+// TODO: Implement this function to run concurrently
     suspend fun fetchPaymentData(): PaymentData {
 
         // Hint: You will need 'async' and 'await()' here!
@@ -26,7 +26,13 @@ class PTPaymentScreen(private val dispatcher: CoroutineDispatcher) {
 
         return PaymentData(payment, cardNetworks)
     }
+...   
+}
+```
 
+Class:
+```
+class PTPaymentScreen(private val dispatcher: CoroutineDispatcher) {
     private suspend fun getPayment(duration: Duration): Payment {
         delay(duration)
         return Payment(id = "01", amount = 499.99)
@@ -36,15 +42,19 @@ class PTPaymentScreen(private val dispatcher: CoroutineDispatcher) {
         delay(duration)
         return listOf("Visa", "MasterCard")
     }
+
+    private suspend fun fraudAnalysis(duration: Duration) {
+        delay(duration)
+    }
 }
 
 data class PaymentData(
-    val payment: Payment,
-    val cardNetworks: List<String>
+val payment: Payment,
+val cardNetworks: List<String>
 )
 
 data class Payment(
-    val id: String,
-    val amount: Double
+val id: String,
+val amount: Double
 )
 ```
