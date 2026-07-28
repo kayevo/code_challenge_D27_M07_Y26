@@ -58,7 +58,7 @@ class TwoSum {
             val targetAmount = totalAmount - amount
             // targetAmount = 7
             for (comparedIndex in index + 1 until transactionAmounts.size) {
-                if(transactionAmounts[comparedIndex] == targetAmount) {
+                if (transactionAmounts[comparedIndex] == targetAmount) {
                     resultTransactionsIndex = intArrayOf(index, comparedIndex)
                 }
             }

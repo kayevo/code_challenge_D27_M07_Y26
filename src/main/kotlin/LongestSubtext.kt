@@ -57,15 +57,15 @@ class LongestSubtext {
         merchants.forEachIndexed { leftIndex, leftMerchant ->
             val merchantSet = HashSet<Char>()
 
-            for(rightIndex in leftIndex until merchants.length){
+            for (rightIndex in leftIndex until merchants.length) {
                 val rightMerchant = merchants[rightIndex]
 
-                if(merchantSet.contains(rightMerchant)){
-                    if(longestMerchantSequence < merchantSet.size){
+                if (merchantSet.contains(rightMerchant)) {
+                    if (longestMerchantSequence < merchantSet.size) {
                         longestMerchantSequence = merchantSet.size
                     }
                     break
-                }else{
+                } else {
                     merchantSet.add(rightMerchant)
                     continue
                 }
