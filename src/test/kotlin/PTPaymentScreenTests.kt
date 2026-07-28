@@ -35,18 +35,15 @@ class PTPaymentScreenTests {
     fun `test GIVEN successful fetch payment and fraud analysis, WHEN fetching payment, THEN returns correct data in correct time`() = runTest {
         // Given
         val expectedDuration: Long = 300
-        val expectedPaymentData = PaymentData(
-            Payment("01", 499.99),
-            listOf("Visa", "MasterCard")
-        )
+        val expectedPayment = Payment("01", 499.99)
         val testDispatcher = StandardTestDispatcher(testScheduler)
         val paymentScreen = PTPaymentScreen(dispatcher = testDispatcher)
 
         // When
-        val paymentData = paymentScreen.fetchPaymentDataWithFraudAnalysis()
+        val paymentData = paymentScreen.getPaymentWithFraudAnalysis()
 
         // Then
-        assertEquals(expectedPaymentData, paymentData)
+        assertEquals(expectedPayment, paymentData)
         assertEquals(expectedDuration, currentTime)
     }
 }
