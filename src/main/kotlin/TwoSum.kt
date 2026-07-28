@@ -34,6 +34,7 @@ Output: [0,1]
  */
 class TwoSum {
 
+    @Suppress("unused")
     fun twoSum(nums: IntArray, target: Int): IntArray {
         return getTransactionsIndicesByAmountOn2(transactionAmounts = nums, totalAmount = target)
     }

@@ -46,11 +46,13 @@ Notice that the answer must be a substring, "pwke" is a subsequence and not a su
  */
 class LongestSubtext {
 
+    @Suppress("unused")
     fun lengthOfLongestSubstring(s: String): Int {
         return getMerchantDiversityScoreOn2(merchants = s)
     }
 
     // Time complexity = O(nˆ2); Space complexity = O(n)
+    @Suppress("unused")
     fun getMerchantDiversityScoreOn2(merchants: String): Int {
         var longestMerchantSequence = 0
 
