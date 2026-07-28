@@ -3,7 +3,7 @@ package org.example
 /**
 Original problem: Two Sum ID 1: LeetCode #1 - Two Sum
 
-Problem: Get transactions by amount.
+Problem: ID 01, Get transactions by amount.
 
 Area: bank transactions management.
 

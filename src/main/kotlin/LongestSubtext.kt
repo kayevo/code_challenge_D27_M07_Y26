@@ -4,7 +4,7 @@ package org.example
 Original problem: Longest Substring Without Repeating Characters
 ID 3: LeetCode #3 - Longest Substring Without Repeating Characters
 
-Problem: Get longest merchant sequence.
+Problem: ID 03, Get longest merchant sequence.
 
 Area: financial fraud analysis.
 
