@@ -34,6 +34,10 @@ Output: [0,1]
  */
 class TwoSum {
 
+    fun twoSum(nums: IntArray, target: Int): IntArray {
+        return getTransactionsIndicesByAmountOn2(transactionAmounts = nums, totalAmount = target)
+    }
+
     // Time complexity = O(nˆ2); Space complexity = O(1)
     fun getTransactionsIndicesByAmountOn2(
         transactionAmounts: IntArray,
